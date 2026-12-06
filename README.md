@@ -4,11 +4,14 @@ I build and operate **cloud infrastructure, Kubernetes platforms, distributed sy
 
 My work spans infrastructure automation, platform engineering, observability, and highly available infrastructure across cloud and on-premise environments.
 
-## Open Source
+## Open Source Contributions
 
-Open source contributions:
+### Infrastructure as Code
 
 * [SeaweedFS](https://github.com/seaweedfs/seaweedfs) — Developed a Terraform provider for S3, IAM and S3 Tables resource management, integrated into the official SeaweedFS repository ([PR #13478](https://github.com/seaweedfs/seaweedfs/pull/13478))
+
+
+## Kubernetes & Helm
 
 * [Apache Flink Kubernetes Operator](https://github.com/apache/flink-kubernetes-operator) — Helm metadata labels ([PR #829](https://github.com/apache/flink-kubernetes-operator/pull/829))
 * [Temporal Helm Charts](https://github.com/temporalio/helm-charts) — added init containers and made `TEMPORAL_ADDRESS` configurable for the namespace init job ([PR #646](https://github.com/temporalio/helm-charts/pull/646), [PR #672](https://github.com/temporalio/helm-charts/pull/672))
@@ -36,5 +39,4 @@ Terraform and OpenTofu provider for managing **SeaweedFS** S3, IAM, and S3 Table
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="45" height="45" alt="Terraform"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" width="45" height="45" alt="Ansible"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="45" height="45" alt="Grafana"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opentelemetry/opentelemetry-original.svg" width="45" height="45" alt="OpenTelemetry"/>
 </p>
