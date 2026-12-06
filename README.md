@@ -6,7 +6,9 @@ My work spans infrastructure automation, platform engineering, observability, an
 
 ## Open Source
 
-Open-source Helm chart contributions:
+Open source contributions:
+
+* [SeaweedFS](https://github.com/seaweedfs/seaweedfs) — Developed a Terraform provider for S3, IAM and S3 Tables resource management, integrated into the official SeaweedFS repository ([PR #13478](https://github.com/seaweedfs/seaweedfs/pull/13478))
 
 * [Apache Flink Kubernetes Operator](https://github.com/apache/flink-kubernetes-operator) — Helm metadata labels ([PR #829](https://github.com/apache/flink-kubernetes-operator/pull/829))
 * [Temporal Helm Charts](https://github.com/temporalio/helm-charts) — added init containers and made `TEMPORAL_ADDRESS` configurable for the namespace init job ([PR #646](https://github.com/temporalio/helm-charts/pull/646), [PR #672](https://github.com/temporalio/helm-charts/pull/672))
