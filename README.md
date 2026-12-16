@@ -23,7 +23,7 @@ My work spans infrastructure automation, platform engineering, observability, an
 
 ### [terraform-proxmox](https://github.com/luiscosta18/terraform-proxmox)
 
-Reusable Terraform modules for **Proxmox VE**, including VM provisioning and **Talos Linux Kubernetes cluster** deployment and bootstrap.
+Reusable OpenTofu modules for **Proxmox VE**, including VM provisioning and **Talos Linux Kubernetes cluster** deployment and bootstrap.
 
 ### [terraform-provider-seaweedfs](https://github.com/luiscosta18/terraform-provider-seaweedfs)
 
